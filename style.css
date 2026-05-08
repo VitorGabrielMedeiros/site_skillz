@@ -466,6 +466,10 @@ body {
   flex-direction: column;
   align-items: center; /* ← ISSO ALINHA TUDO */
   text-align: center;
+
+  p{
+    text-align: justify;
+  }
 }
 
 /* GRADIENT TEXT */
@@ -756,6 +760,7 @@ body {
   line-height:1.8;
   color:rgba(255,255,255,.78);
   margin-bottom:28px;
+  text-align: justify;
 }
 
 .team-roles{
@@ -851,6 +856,7 @@ body {
   line-height:1.8;
   color:rgba(255,255,255,.72);
   font-weight:400;
+  
 }
 
 /* ===============================
@@ -888,6 +894,7 @@ SELO INTERNO
   min-height:220px;
   transition:.35s ease;
   overflow:hidden;
+  margin-bottom: 20px;
 }
 
 .team-person-card:hover{
@@ -1049,6 +1056,10 @@ SELO INTERNO
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+
+  p{
+    text-align: justify;
+  }
 }
 
 .sobre-logo {
@@ -1075,7 +1086,7 @@ SELO INTERNO
 }
 
 .info-highlight::before {
-  content: '"';
+  
   font-size: 4rem;
   color: var(--gold-400);
   position: absolute;
@@ -1230,7 +1241,7 @@ SELO INTERNO
   color: var(--text-secondary);
   font-size: var(--font-size-base);
   line-height: 1.7;
-  text-align: start;
+  text-align: justify;
 }
 
 /* ==========================================================================
@@ -1239,7 +1250,7 @@ SELO INTERNO
 /* CONTAINER */
 /*DISTANCIA ENTRE AS SESSOES*/
 .aba-servicos {
-  margin-bottom: 100px;
+  margin-bottom: 150px;
 }
 
 /* TÍTULO */
@@ -1267,6 +1278,7 @@ SELO INTERNO
   border-radius: 12px;
   cursor: pointer;
   transition: 0.3s;
+  text-align: justify;
 }
 
 .aba-card:hover {
@@ -1299,7 +1311,7 @@ SELO INTERNO
   position: relative;
   width: 100%;
   max-width: 650px;
-  height: 750px;
+  height: 850px;
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 25px 60px rgba(0,0,0,0.4);
@@ -1317,7 +1329,7 @@ SELO INTERNO
 
 
 .slider-container {
-  margin-top: 30px;
+  margin-top: -950px;
   flex: 1;
   display: flex;
   justify-content: flex-end;
@@ -1522,6 +1534,24 @@ SELO INTERNO
   font-size: var(--font-size-sm);
   opacity: 0.6;
 }
+
+.contact-link {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  margin-top: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+}
+
+.contact-link:hover {
+  color: #00ff88;
+  transform: translateX(4px);
+}
+
+
 
 /* ==========================================================================
    RESPONSIVE DESIGN SYSTEM (Mobile First)
