@@ -1104,6 +1104,7 @@ SELO INTERNO
   position: relative;
 }
 
+
 .slide {
   position: absolute;
   top: 0;
@@ -1250,7 +1251,7 @@ SELO INTERNO
 /* CONTAINER */
 /*DISTANCIA ENTRE AS SESSOES*/
 .aba-servicos {
-  margin-bottom: 150px;
+  margin-bottom: -800px;
 }
 
 /* TÍTULO */
@@ -1310,9 +1311,9 @@ SELO INTERNO
 #servicos-slider {
   position: relative;
   width: 100%;
-  max-width: 650px;
+  max-width: 600px;
   height: 850px;
-  border-radius: 20px;
+  border-radius: 24px;
   overflow: hidden;
   box-shadow: 0 25px 60px rgba(0,0,0,0.4);
 }
@@ -1329,11 +1330,20 @@ SELO INTERNO
 
 
 .slider-container {
-  margin-top: -950px;
+  margin-top: 20px;
   flex: 1;
   display: flex;
   justify-content: flex-end;
   position: relative;
+}
+
+.slider-servico{
+  position: sticky;
+  top: -950px;
+  margin-left: 750px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
 }
 
 /* IMAGEM ATIVA */
