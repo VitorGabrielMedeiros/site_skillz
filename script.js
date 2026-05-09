@@ -93,22 +93,19 @@ document.addEventListener('DOMContentLoaded', function () {
   /* =========================
      5. SERVIÇOS (CARDS CONTROLAM)
   ========================= */
-  const servicosSlides = document.querySelectorAll('#servicos-slider .slide');
+  // SUBSTITUA a seção 5 do JS por esta:
+const servicosSlides = document.querySelectorAll('.slider-servico .slide');  // ✅ CORRIGIDO
 
-  document.querySelectorAll('.aba-card').forEach((card, index) => {
-    card.addEventListener('click', () => {
-
-      // ativa card
-      document.querySelectorAll('.aba-card').forEach(c => c.classList.remove('active'));
-      card.classList.add('active');
-
-      // mostra slide correto
-      servicosSlides.forEach((slide, i) => {
-        slide.classList.toggle('active', i === index);
-      });
-
+document.querySelectorAll('.aba-card').forEach((card, index) => {
+  card.addEventListener('click', () => {
+    document.querySelectorAll('.aba-card').forEach(c => c.classList.remove('active'));
+    card.classList.add('active');
+    
+    servicosSlides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);  // ✅ index sequencial 0,1,2,3
     });
   });
+});
 
   /* =========================
      6. SCROLL SPY (CORRIGIDO)
