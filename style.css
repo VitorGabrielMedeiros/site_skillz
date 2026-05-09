@@ -1251,7 +1251,7 @@ SELO INTERNO
 /* CONTAINER */
 /*DISTANCIA ENTRE AS SESSOES*/
 .aba-servicos {
-  margin-bottom: -800px;
+  margin-bottom: 120px;
 }
 
 /* TÍTULO */
@@ -1273,7 +1273,7 @@ SELO INTERNO
 /* CARDS */
 .aba-card {
   max-width: 600px;
-   background: rgba(102, 126, 234, 0.1);
+  background: rgba(102, 126, 234, 0.1);
   border: 1px solid rgba(102, 126, 234, 0.1);
   padding: 25px;
   border-radius: 12px;
@@ -1312,7 +1312,6 @@ SELO INTERNO
   position: relative;
   width: 100%;
   max-width: 600px;
-  height: 850px;
   border-radius: 24px;
   overflow: hidden;
   box-shadow: 0 25px 60px rgba(0,0,0,0.4);
@@ -1335,15 +1334,29 @@ SELO INTERNO
   display: flex;
   justify-content: flex-end;
   position: relative;
+  border-radius: 28px;                /* ← PAI TAMBÉM */
+  overflow: hidden;
 }
 
-.slider-servico{
-  position: sticky;
-  top: -950px;
-  margin-left: 750px;
-  display: flex;
-  justify-content: flex-end;
-  align-items: flex-start;
+.servicos-layout {
+  display: grid !important;
+  grid-template-columns: 1fr 700px;
+  gap: 5rem;
+  align-self: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: 28px;
+}
+
+.slider-servico {
+  height: 650px !important;      /* ← GIGANTE */
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  justify-self: center;
+  border-radius: 28px;                  /* ← Bordas mais arredondadas */
+  overflow: hidden !important;        
+  box-shadow: 0 35px 80px rgba(0,0,0,0.5);  /* ← Sombra épica */
 }
 
 /* IMAGEM ATIVA */
@@ -1352,13 +1365,12 @@ SELO INTERNO
 }
 
 /* RESPONSIVO */
-@media (max-width: 800px) {
-  .servicos-layout {
-    flex-direction: column;
+@media (max-width: 992px) {
+  .slider-servico {
+    height: 480px !important;
   }
-
-  .slider-container {
-    justify-content: center;
+  .servicos-layout {
+    grid-template-columns: 1fr;
   }
 }
 /* ==========================================================================
@@ -1955,13 +1967,6 @@ button:hover {
 }
 
 /* ✅ CORREÇÕES FINAIS CSS */
-.servicos-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: start;
-  margin-top: 4rem;
-}
 
 .aba-wrapper {
   display: flex;
